@@ -1,5 +1,5 @@
 export const revealVariants = {
-  hidden: { opacity: 0, y: 18 },
+  hidden: (distance) => ({ opacity: 0, y: distance }),
   visible: { opacity: 1, y: 0 },
 }
 

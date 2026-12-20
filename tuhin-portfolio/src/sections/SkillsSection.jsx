@@ -3,11 +3,11 @@ import Reveal from '../components/Reveal.jsx'
 
 function EducationCard() {
   return (
-    <div className="education-card">
+    <Reveal className="education-card">
       <span className="eyebrow">EDUCATION</span>
       <h3>{education.degree}</h3><p>{education.school}</p>
       <span className="education-meta">{education.period} <i>·</i> CGPA {education.cgpa}</span>
-    </div>
+    </Reveal>
   )
 }
 
