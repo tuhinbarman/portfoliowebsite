@@ -9,10 +9,11 @@ Use this file as the milestone tracker. Mark an item complete only after verifyi
 - [x] Inspect inspiration websites/screenshots; propose three original concepts.
 - [x] Owner approves visual direction and updated design specification.
 - [x] Implement navigation and hero.
-- [x] Implement selected projects and project storytelling.
+- [x] Implement selected personal projects and enterprise projects and project storytelling.
 - [x] Implement experience, skills, education and awards.
 - [x] Implement about, contact and footer. Resume download omitted pending public-download review.
 - [x] Refine responsive layouts and motion.
+- [x] Implement hovering effect for all the cards when cursor on top.
 - [ ] Run UI review across viewport sizes; keyboard and reduced-motion checks.
 - [ ] Finalize SEO, assets, content accuracy and performance.
 - [ ] Run complete verification and obtain owner's deployment approval.
@@ -21,8 +22,10 @@ Use this file as the milestone tracker. Mark an item complete only after verifyi
 ## Decisions and status
 
 - Stack: React + JavaScript/JSX, Vite, Tailwind, Motion and Lucide.
-- Design: owner-approved Systems editorial direction; warm paper, ink, muted green and rust accent.
-- Resume: supplied PDF used for visible professional facts. PDF is not linked or copied into the app bundle because it contains personal contact details and public download was not explicitly approved.
-- References: reviewed listed sites for general principles; no supplied screenshots were available and no reference layouts/assets were copied.
+- Design: owner-approved Systems editorial direction; dark background, monochrome hero portrait and lime accents per docs/DESIGN.md.
+- Resume: supplied PDF used for visible professional facts. Both PDFs in public/ are copied by Vite despite having no download link. Resolve before publishing.
+- References: used the supplied screenshot for the portrait and grid treatment. See docs/REFERENCES.md.
 - Implementation: React, JavaScript/JSX, Vite, Tailwind CSS v4, Motion, and Lucide React.
 - Preparation verification: npm ci, lint, all 3 unit tests and production build passed. Browser smoke tests could not run because Chromium was unavailable and the browser download was blocked. Repeat on your machine.
+- Hero and card verification: lint and production build passed. Chrome showed no horizontal overflow at 320, 375, 768, 1024 and 1440 px. Keyboard menu activation passed at 375 px. All eight card styles changed color on hover and suppressed lift with reduced motion. The current package has no test script.
+- Personal projects now follow the two enterprise cards. The backend résumé lists one personal project, YouTube Trending Data Pipeline. Its GitHub URL returned HTTP 200. Lint, build and Chrome checks passed across the five target widths, including link focus and a desktop hover check.

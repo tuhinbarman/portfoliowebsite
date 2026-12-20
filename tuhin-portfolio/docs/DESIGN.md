@@ -20,6 +20,7 @@ Typography: Space Grotesk for display, Inter for body, JetBrains Mono for techni
 ## Layout
 
 - Hero: strong typographic statement, concise professional copy, primary work CTA and verified resume link.
+- Can provide background portfolio user image from assets folder to make it aesthetic.
 - Selected work: generous cards or editorial rows, meaningful original diagrams or real approved screenshots.
 - Experience: readable timeline with clear roles, dates and impact.
 - Skills: bento-inspired groupings based on actual capabilities, not arbitrary ratings.

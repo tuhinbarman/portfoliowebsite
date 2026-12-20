@@ -25,10 +25,11 @@ No runtime API. No authentication, database or server. A contact link uses mailt
 - public/: final approved resume, favicon and public media.
 - content/: private intake inputs (excluded from Git).
 - tests/: Vitest unit tests and Playwright browser tests in separate directories.
+- assets/: contains reference images or screenshots for inspirations.
 
 ## Data contracts (JavaScript)
 
-profile: { name, headline, summary, links: [{ label, href }], resumeUrl }
+profile: { name, headline, summary, links: [{ label, href }], resumeUrl , background user image}
 professional projects: { id, title, summary, contribution, technologies, impact, links, image }
 personal projects : { id, title, summary, contribution, technologies, impact, links, image }
 experience: { id, company, role, start, end, highlights, technologies }

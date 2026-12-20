@@ -14,7 +14,8 @@ These links and inspiration targets were selected as starting points, not verifi
 | [Bento Grids](https://bentogrids.com/)               | Modular layouts                                             |
 | [Awwwards](https://www.awwwards.com/)                | Creative portfolio discovery                                |
 | [Godly](https://godly.website/)                      | Modern art direction                                        |
-| [Codrops](https://tympanus.net/codrops/)             | Animation concepts and techniques                           |
+| [Codrops](https://tympanus.net/codrops/)             | Animation concepts and techniques |
+| [Lando Norris](https://landonorris.com/)     | Take inspiration for background images |
 
 ## Reference review process
 
@@ -23,9 +24,11 @@ These links and inspiration targets were selected as starting points, not verifi
 3. If Codex cannot access a website or inspect an image, attach the screenshot in the conversation or describe what you like.
 4. Propose three original visual directions and choose one with the owner.
 5. Never reproduce distinctive branding, layout, graphics, text or source code from these examples.
+6. Also review the supplied images in src/assets/.
+
 
 ## Findings log (fill in during design phase)
 
 | Screenshot / URL | Observed detail | Original adaptation | Decision |
 | ---------------- | --------------- | ------------------- | -------- |
-| Pending          | Pending         | Pending             | Pending  |
+| src/assets/Screenshot From 2026-12-20 23-13-50.png | Hero with monochrome portrait and faint grid | Blend Tuhin_Passport.jpeg into the dark hero and stack it below the actions on phones | Implemented |

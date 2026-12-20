@@ -34,6 +34,19 @@ export const projects = [
   },
 ]
 
+export const personalProjects = [
+  {
+    id: 'youtube-trending',
+    visual: 'youtube-pipeline',
+    name: 'YouTube Trending Data Pipeline',
+    system: 'DATA ENGINEERING · AWS',
+    summary: 'I built a batch pipeline on AWS that turns CSV and JSON files about trending YouTube videos into datasets for analysis.',
+    outcome: 'The pipeline uses a medallion architecture to organize processing stages, validate data quality and write partitioned Parquet files for queries in Athena.',
+    stack: ['Python', 'PySpark', 'S3', 'Lambda', 'Glue', 'Athena', 'Step Functions', 'SNS', 'Parquet'],
+    repository: 'https://github.com/tuhinbarman/youtube-datapipeline-proj',
+  },
+]
+
 export const experience = [
   {
     title: 'Solution Developer',
